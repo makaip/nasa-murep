@@ -1,0 +1,18 @@
+scope,paper_figure,y,group,slope,intercept,r2,n_pixel_days,slope_ci95_low,slope_ci95_high,n_bootstrap_blocks,source_script
+All months 2010-2019,,log10 S275-295,pooled,-0.176292,-1.53764,0.932063,55889548,,,,experiments/redo/chl_cdom_scatter.py
+All months 2010-2019,,log10 S275-295,inside,-0.180605,-1.54378,0.876846,1398039,,,,experiments/redo/chl_cdom_scatter.py
+All months 2010-2019,,log10 S275-295,outside,-0.175735,-1.53713,0.930842,54491509,,,,experiments/redo/chl_cdom_scatter.py
+All months 2010-2019,,log10 S300-600,pooled,-0.0943374,-1.66861,0.929067,55889548,,,,experiments/redo/chl_cdom_scatter.py
+All months 2010-2019,,log10 S300-600,inside,-0.0975676,-1.67294,0.8659,1398039,,,,experiments/redo/chl_cdom_scatter.py
+All months 2010-2019,,log10 S300-600,outside,-0.0939428,-1.66825,0.928011,54491509,,,,experiments/redo/chl_cdom_scatter.py
+All months 2010-2019,,log10 aCDOM412,pooled,0.687037,-0.958767,0.941523,55876987,,,,experiments/redo/chl_cdom_scatter.py
+All months 2010-2019,,log10 aCDOM412,inside,0.688742,-0.943039,0.909032,1394688,,,,experiments/redo/chl_cdom_scatter.py
+All months 2010-2019,,log10 aCDOM412,outside,0.68571,-0.960063,0.939994,54482299,,,,experiments/redo/chl_cdom_scatter.py
+May 2018,Fig 17,log10 aCDOM412,inside,0.636302,-0.927106,0.772154,14578,0.58275,0.7054,29,experiments/redo/figs_12_14.py
+May 2018,Fig 17,log10 aCDOM412,outside,0.661962,-0.971482,0.930266,470779,0.643798,0.679328,31,experiments/redo/figs_12_14.py
+May-Sep 2010-2019,Fig 18,log10 aCDOM412,inside,0.661594,-0.938189,0.857893,921961,0.63628,0.690721,50,experiments/redo/figs_12_14.py
+May-Sep 2010-2019,Fig 18,log10 aCDOM412,outside,0.670806,-0.963749,0.940734,19387278,0.663353,0.678818,50,experiments/redo/figs_12_14.py
+Oct-Apr 2010-2019,Fig 19,log10 aCDOM412,inside,0.698693,-0.953446,0.944,472727,0.675815,0.718508,45,experiments/redo/figs_12_14.py
+Oct-Apr 2010-2019,Fig 19,log10 aCDOM412,outside,0.700793,-0.95554,0.936542,35095021,0.692818,0.709505,70,experiments/redo/figs_12_14.py
+All months 2010-2019,Fig 20,log10 aCDOM412,inside,0.688742,-0.943039,0.909032,1394688,0.668524,0.710587,95,experiments/redo/figs_12_14.py
+All months 2010-2019,Fig 20,log10 aCDOM412,outside,0.68571,-0.960063,0.939994,54482299,0.680056,0.69243,120,experiments/redo/figs_12_14.py

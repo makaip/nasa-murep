@@ -6,6 +6,8 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
+from matplotlib.colors import LogNorm
+from matplotlib.ticker import FixedLocator, FuncFormatter, NullLocator
 import cartopy.crs as ccrs
 import cartopy.feature as cfeature
 
@@ -35,7 +37,7 @@ LAT_MAX, LON_MAX = 22.86906, -85.61256
 
 PLOT_CONFIGS = [
     # (variable, colorbar label, colormap, vmin, vmax)
-    ('log_chlor', 'log10(mg/m³)', 'viridis', None, None),
+    ('log_chlor', 'Chlorophyll-a (mg m$^{-3}$)', 'viridis', None, None),   # drawn on a log color scale, ticks in mg m^-3
     ('sst', '°C', 'RdYlBu_r', None, None),
     ('ssl', 'm', 'magma', None, None),
     ('cdom_412', 'CDOM (412 nm)', 'cividis', None, None),
@@ -155,6 +157,11 @@ def plot_monthly_variable(monthly_means, lon_grid, lat_grid, var_key, unit_label
         # Round the colorbar range outward to clean values.
         vmin, vmax = nice_limits(vmin, vmax) or (vmin, vmax)
 
+    norm = None
+    if var_key == 'log_chlor':
+        # Same color range as the log10 map, but plot mg m^-3 values through a LogNorm.
+        norm = LogNorm(10 ** vmin, 10 ** vmax)
+
     print(f"Plotting {var_key}: vmin={vmin:.2f}, vmax={vmax:.2f}")
 
     fig, axes = plt.subplots(3, 4, figsize=(28, 10),
@@ -172,10 +179,11 @@ def plot_monthly_variable(monthly_means, lon_grid, lat_grid, var_key, unit_label
             ax.set_title(f"{MONTH_NAMES[month_num - 1]}\nNo Data", fontsize=10)
             continue
 
+        scale = {'vmin': vmin, 'vmax': vmax} if norm is None else {'norm': norm}
         mesh = ax.pcolormesh(
-            lon_grid, lat_grid, data_grid,
+            lon_grid, lat_grid, data_grid if norm is None else 10 ** data_grid,
             cmap=cmap, transform=ccrs.PlateCarree(),
-            vmin=vmin, vmax=vmax, shading='auto', zorder=1
+            shading='auto', zorder=1, **scale
         )
         mesh_for_cbar = mesh_for_cbar or mesh
         ax.set_title(MONTH_NAMES[month_num - 1], fontsize=10)
@@ -185,6 +193,11 @@ def plot_monthly_variable(monthly_means, lon_grid, lat_grid, var_key, unit_label
         cax = fig.add_axes([0.915, 0.04, 0.012, 0.88])
         cbar = fig.colorbar(mesh_for_cbar, cax=cax)
         cbar.set_label(unit_label, fontsize=12)
+        if norm is not None:
+            ticks = [t for t in (0.01, 0.03, 0.1, 0.3, 1, 3, 10, 30) if norm.vmin <= t <= norm.vmax]
+            cbar.ax.yaxis.set_major_locator(FixedLocator(ticks))
+            cbar.ax.yaxis.set_major_formatter(FuncFormatter(lambda v, _: f'{v:g}'))
+            cbar.ax.yaxis.set_minor_locator(NullLocator())
 
     out_dir.mkdir(parents=True, exist_ok=True)
     plt.savefig(out_dir / var_key)
@@ -198,7 +211,10 @@ def main():
     print(f"Processing data for {TARGET_YEAR}...")
     monthly_means = build_monthly_means(df, TARGET_YEAR, RAW_VARS, MIN_VALID_DAYS)
 
+    only = os.environ.get("YUC_RAW_VARS")   # optional comma-separated subset, e.g. log_chlor
     for var_key, unit_label, cmap, vmin, vmax in PLOT_CONFIGS:
+        if only and var_key not in only.split(','):
+            continue
         plot_monthly_variable(monthly_means, lon_grid, lat_grid,
                                var_key, unit_label, cmap, vmin, vmax, OUT_DIR)
 

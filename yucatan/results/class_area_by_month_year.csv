@@ -1,0 +1,241 @@
+class,year,month,class_px,pct_of_deep_pixels,source_script
+IF,2010,Jan,0,0,experiments/redo/iforest.py
+IF,2010,Feb,0,0,experiments/redo/iforest.py
+IF,2010,Mar,0,0,experiments/redo/iforest.py
+IF,2010,Apr,0,0,experiments/redo/iforest.py
+IF,2010,May,1123,2.72944,experiments/redo/iforest.py
+IF,2010,Jun,264,0.641649,experiments/redo/iforest.py
+IF,2010,Jul,2053,4.98979,experiments/redo/iforest.py
+IF,2010,Aug,1457,3.54122,experiments/redo/iforest.py
+IF,2010,Sep,3030,7.36438,experiments/redo/iforest.py
+IF,2010,Oct,2052,4.98736,experiments/redo/iforest.py
+IF,2010,Nov,0,0,experiments/redo/iforest.py
+IF,2010,Dec,14,0.0340268,experiments/redo/iforest.py
+IF,2011,Jan,0,0,experiments/redo/iforest.py
+IF,2011,Feb,0,0,experiments/redo/iforest.py
+IF,2011,Mar,77,0.187148,experiments/redo/iforest.py
+IF,2011,Apr,2680,6.51371,experiments/redo/iforest.py
+IF,2011,May,3156,7.67062,experiments/redo/iforest.py
+IF,2011,Jun,1661,4.03704,experiments/redo/iforest.py
+IF,2011,Jul,1803,4.38217,experiments/redo/iforest.py
+IF,2011,Aug,2336,5.67762,experiments/redo/iforest.py
+IF,2011,Sep,1600,3.88878,experiments/redo/iforest.py
+IF,2011,Oct,850,2.06591,experiments/redo/iforest.py
+IF,2011,Nov,170,0.413183,experiments/redo/iforest.py
+IF,2011,Dec,0,0,experiments/redo/iforest.py
+IF,2012,Jan,0,0,experiments/redo/iforest.py
+IF,2012,Feb,163,0.39617,experiments/redo/iforest.py
+IF,2012,Mar,319,0.775326,experiments/redo/iforest.py
+IF,2012,Apr,1852,4.50126,experiments/redo/iforest.py
+IF,2012,May,1395,3.39053,experiments/redo/iforest.py
+IF,2012,Jun,404,0.981917,experiments/redo/iforest.py
+IF,2012,Jul,644,1.56523,experiments/redo/iforest.py
+IF,2012,Aug,994,2.41591,experiments/redo/iforest.py
+IF,2012,Sep,36,0.0874976,experiments/redo/iforest.py
+IF,2012,Oct,0,0,experiments/redo/iforest.py
+IF,2012,Nov,774,1.8812,experiments/redo/iforest.py
+IF,2012,Dec,18,0.0437488,experiments/redo/iforest.py
+IF,2013,Jan,0,0,experiments/redo/iforest.py
+IF,2013,Feb,251,0.610052,experiments/redo/iforest.py
+IF,2013,Mar,0,0,experiments/redo/iforest.py
+IF,2013,Apr,143,0.34756,experiments/redo/iforest.py
+IF,2013,May,1159,2.81694,experiments/redo/iforest.py
+IF,2013,Jun,447,1.08643,experiments/redo/iforest.py
+IF,2013,Jul,1508,3.66518,experiments/redo/iforest.py
+IF,2013,Aug,1909,4.6398,experiments/redo/iforest.py
+IF,2013,Sep,454,1.10344,experiments/redo/iforest.py
+IF,2013,Oct,674,1.63815,experiments/redo/iforest.py
+IF,2013,Nov,752,1.82773,experiments/redo/iforest.py
+IF,2013,Dec,0,0,experiments/redo/iforest.py
+IF,2014,Jan,0,0,experiments/redo/iforest.py
+IF,2014,Feb,0,0,experiments/redo/iforest.py
+IF,2014,Mar,702,1.7062,experiments/redo/iforest.py
+IF,2014,Apr,1137,2.76346,experiments/redo/iforest.py
+IF,2014,May,690,1.67704,experiments/redo/iforest.py
+IF,2014,Jun,1668,4.05405,experiments/redo/iforest.py
+IF,2014,Jul,2544,6.18316,experiments/redo/iforest.py
+IF,2014,Aug,1247,3.03082,experiments/redo/iforest.py
+IF,2014,Sep,2383,5.79185,experiments/redo/iforest.py
+IF,2014,Oct,2169,5.27173,experiments/redo/iforest.py
+IF,2014,Nov,811,1.97113,experiments/redo/iforest.py
+IF,2014,Dec,0,0,experiments/redo/iforest.py
+IF,2015,Jan,0,0,experiments/redo/iforest.py
+IF,2015,Feb,0,0,experiments/redo/iforest.py
+IF,2015,Mar,9,0.0218744,experiments/redo/iforest.py
+IF,2015,Apr,2471,6.00574,experiments/redo/iforest.py
+IF,2015,May,3663,8.90288,experiments/redo/iforest.py
+IF,2015,Jun,3315,8.05707,experiments/redo/iforest.py
+IF,2015,Jul,3510,8.53101,experiments/redo/iforest.py
+IF,2015,Aug,2338,5.68248,experiments/redo/iforest.py
+IF,2015,Sep,660,1.60412,experiments/redo/iforest.py
+IF,2015,Oct,197,0.478806,experiments/redo/iforest.py
+IF,2015,Nov,869,2.11209,experiments/redo/iforest.py
+IF,2015,Dec,0,0,experiments/redo/iforest.py
+IF,2016,Jan,172,0.418044,experiments/redo/iforest.py
+IF,2016,Feb,0,0,experiments/redo/iforest.py
+IF,2016,Mar,2,0.00486098,experiments/redo/iforest.py
+IF,2016,Apr,152,0.369434,experiments/redo/iforest.py
+IF,2016,May,582,1.41454,experiments/redo/iforest.py
+IF,2016,Jun,427,1.03782,experiments/redo/iforest.py
+IF,2016,Jul,1273,3.09401,experiments/redo/iforest.py
+IF,2016,Aug,2324,5.64845,experiments/redo/iforest.py
+IF,2016,Sep,37,0.0899281,experiments/redo/iforest.py
+IF,2016,Oct,385,0.935738,experiments/redo/iforest.py
+IF,2016,Nov,1406,3.41727,experiments/redo/iforest.py
+IF,2016,Dec,700,1.70134,experiments/redo/iforest.py
+IF,2017,Jan,0,0,experiments/redo/iforest.py
+IF,2017,Feb,0,0,experiments/redo/iforest.py
+IF,2017,Mar,254,0.617344,experiments/redo/iforest.py
+IF,2017,Apr,279,0.678106,experiments/redo/iforest.py
+IF,2017,May,1573,3.82316,experiments/redo/iforest.py
+IF,2017,Jun,1881,4.57175,experiments/redo/iforest.py
+IF,2017,Jul,910,2.21174,experiments/redo/iforest.py
+IF,2017,Aug,1609,3.91066,experiments/redo/iforest.py
+IF,2017,Sep,1034,2.51312,experiments/redo/iforest.py
+IF,2017,Oct,3993,9.70494,experiments/redo/iforest.py
+IF,2017,Nov,934,2.27008,experiments/redo/iforest.py
+IF,2017,Dec,43,0.104511,experiments/redo/iforest.py
+IF,2018,Jan,15,0.0364573,experiments/redo/iforest.py
+IF,2018,Feb,0,0,experiments/redo/iforest.py
+IF,2018,Mar,909,2.20931,experiments/redo/iforest.py
+IF,2018,Apr,666,1.61871,experiments/redo/iforest.py
+IF,2018,May,1160,2.81937,experiments/redo/iforest.py
+IF,2018,Jun,2090,5.07972,experiments/redo/iforest.py
+IF,2018,Jul,820,1.993,experiments/redo/iforest.py
+IF,2018,Aug,1979,4.80994,experiments/redo/iforest.py
+IF,2018,Sep,1048,2.54715,experiments/redo/iforest.py
+IF,2018,Oct,1263,3.06971,experiments/redo/iforest.py
+IF,2018,Nov,93,0.226035,experiments/redo/iforest.py
+IF,2018,Dec,14,0.0340268,experiments/redo/iforest.py
+IF,2019,Jan,0,0,experiments/redo/iforest.py
+IF,2019,Feb,0,0,experiments/redo/iforest.py
+IF,2019,Mar,663,1.61141,experiments/redo/iforest.py
+IF,2019,Apr,419,1.01837,experiments/redo/iforest.py
+IF,2019,May,1960,4.76376,experiments/redo/iforest.py
+IF,2019,Jun,2569,6.24392,experiments/redo/iforest.py
+IF,2019,Jul,2263,5.50019,experiments/redo/iforest.py
+IF,2019,Aug,2537,6.16615,experiments/redo/iforest.py
+IF,2019,Sep,1551,3.76969,experiments/redo/iforest.py
+IF,2019,Oct,2836,6.89286,experiments/redo/iforest.py
+IF,2019,Nov,760,1.84717,experiments/redo/iforest.py
+IF,2019,Dec,138,0.335407,experiments/redo/iforest.py
+-1 sigma,2010,Jan,4358,10.5921,experiments/redo/sigma.py
+-1 sigma,2010,Feb,694,1.68676,experiments/redo/sigma.py
+-1 sigma,2010,Mar,1688,4.10266,experiments/redo/sigma.py
+-1 sigma,2010,Apr,4324,10.5094,experiments/redo/sigma.py
+-1 sigma,2010,May,6279,15.261,experiments/redo/sigma.py
+-1 sigma,2010,Jun,8205,19.9422,experiments/redo/sigma.py
+-1 sigma,2010,Jul,7949,19.3199,experiments/redo/sigma.py
+-1 sigma,2010,Aug,6216,15.1079,experiments/redo/sigma.py
+-1 sigma,2010,Sep,6551,15.9221,experiments/redo/sigma.py
+-1 sigma,2010,Oct,5130,12.4684,experiments/redo/sigma.py
+-1 sigma,2010,Nov,4274,10.3879,experiments/redo/sigma.py
+-1 sigma,2010,Dec,4944,12.0163,experiments/redo/sigma.py
+-1 sigma,2011,Jan,1709,4.1537,experiments/redo/sigma.py
+-1 sigma,2011,Feb,499,1.21281,experiments/redo/sigma.py
+-1 sigma,2011,Mar,3949,9.598,experiments/redo/sigma.py
+-1 sigma,2011,Apr,6513,15.8298,experiments/redo/sigma.py
+-1 sigma,2011,May,6654,16.1725,experiments/redo/sigma.py
+-1 sigma,2011,Jun,7880,19.1522,experiments/redo/sigma.py
+-1 sigma,2011,Jul,7086,17.2224,experiments/redo/sigma.py
+-1 sigma,2011,Aug,6073,14.7604,experiments/redo/sigma.py
+-1 sigma,2011,Sep,7209,17.5214,experiments/redo/sigma.py
+-1 sigma,2011,Oct,5868,14.2621,experiments/redo/sigma.py
+-1 sigma,2011,Nov,5705,13.8659,experiments/redo/sigma.py
+-1 sigma,2011,Dec,3134,7.61715,experiments/redo/sigma.py
+-1 sigma,2012,Jan,2003,4.86827,experiments/redo/sigma.py
+-1 sigma,2012,Feb,2873,6.98279,experiments/redo/sigma.py
+-1 sigma,2012,Mar,4471,10.8667,experiments/redo/sigma.py
+-1 sigma,2012,Apr,5406,13.1392,experiments/redo/sigma.py
+-1 sigma,2012,May,5711,13.8805,experiments/redo/sigma.py
+-1 sigma,2012,Jun,6519,15.8444,experiments/redo/sigma.py
+-1 sigma,2012,Jul,5609,13.6326,experiments/redo/sigma.py
+-1 sigma,2012,Aug,7202,17.5044,experiments/redo/sigma.py
+-1 sigma,2012,Sep,6318,15.3558,experiments/redo/sigma.py
+-1 sigma,2012,Oct,7289,17.7158,experiments/redo/sigma.py
+-1 sigma,2012,Nov,7215,17.536,experiments/redo/sigma.py
+-1 sigma,2012,Dec,5616,13.6496,experiments/redo/sigma.py
+-1 sigma,2013,Jan,1968,4.7832,experiments/redo/sigma.py
+-1 sigma,2013,Feb,1064,2.58604,experiments/redo/sigma.py
+-1 sigma,2013,Mar,3420,8.31227,experiments/redo/sigma.py
+-1 sigma,2013,Apr,5141,12.4951,experiments/redo/sigma.py
+-1 sigma,2013,May,5808,14.1163,experiments/redo/sigma.py
+-1 sigma,2013,Jun,6822,16.5808,experiments/redo/sigma.py
+-1 sigma,2013,Jul,5907,14.3569,experiments/redo/sigma.py
+-1 sigma,2013,Aug,6274,15.2489,experiments/redo/sigma.py
+-1 sigma,2013,Sep,6343,15.4166,experiments/redo/sigma.py
+-1 sigma,2013,Oct,7283,17.7012,experiments/redo/sigma.py
+-1 sigma,2013,Nov,5621,13.6618,experiments/redo/sigma.py
+-1 sigma,2013,Dec,1715,4.16829,experiments/redo/sigma.py
+-1 sigma,2014,Jan,2671,6.49183,experiments/redo/sigma.py
+-1 sigma,2014,Feb,4256,10.3442,experiments/redo/sigma.py
+-1 sigma,2014,Mar,4482,10.8934,experiments/redo/sigma.py
+-1 sigma,2014,Apr,9051,21.9983,experiments/redo/sigma.py
+-1 sigma,2014,May,5754,13.985,experiments/redo/sigma.py
+-1 sigma,2014,Jun,6164,14.9815,experiments/redo/sigma.py
+-1 sigma,2014,Jul,5879,14.2888,experiments/redo/sigma.py
+-1 sigma,2014,Aug,6013,14.6145,experiments/redo/sigma.py
+-1 sigma,2014,Sep,5678,13.8003,experiments/redo/sigma.py
+-1 sigma,2014,Oct,5806,14.1114,experiments/redo/sigma.py
+-1 sigma,2014,Nov,6561,15.9464,experiments/redo/sigma.py
+-1 sigma,2014,Dec,4185,10.1716,experiments/redo/sigma.py
+-1 sigma,2015,Jan,22,0.0534707,experiments/redo/sigma.py
+-1 sigma,2015,Feb,687,1.66975,experiments/redo/sigma.py
+-1 sigma,2015,Mar,4799,11.6639,experiments/redo/sigma.py
+-1 sigma,2015,Apr,5539,13.4625,experiments/redo/sigma.py
+-1 sigma,2015,May,6594,16.0266,experiments/redo/sigma.py
+-1 sigma,2015,Jun,7133,17.3367,experiments/redo/sigma.py
+-1 sigma,2015,Jul,6414,15.5892,experiments/redo/sigma.py
+-1 sigma,2015,Aug,6506,15.8128,experiments/redo/sigma.py
+-1 sigma,2015,Sep,6078,14.7725,experiments/redo/sigma.py
+-1 sigma,2015,Oct,7908,19.2203,experiments/redo/sigma.py
+-1 sigma,2015,Nov,6267,15.2319,experiments/redo/sigma.py
+-1 sigma,2015,Dec,5350,13.0031,experiments/redo/sigma.py
+-1 sigma,2016,Jan,1172,2.84853,experiments/redo/sigma.py
+-1 sigma,2016,Feb,2283,5.5488,experiments/redo/sigma.py
+-1 sigma,2016,Mar,4394,10.6796,experiments/redo/sigma.py
+-1 sigma,2016,Apr,6445,15.6645,experiments/redo/sigma.py
+-1 sigma,2016,May,5763,14.0069,experiments/redo/sigma.py
+-1 sigma,2016,Jun,6502,15.803,experiments/redo/sigma.py
+-1 sigma,2016,Jul,5799,14.0944,experiments/redo/sigma.py
+-1 sigma,2016,Aug,6797,16.52,experiments/redo/sigma.py
+-1 sigma,2016,Sep,6002,14.5878,experiments/redo/sigma.py
+-1 sigma,2016,Oct,6405,15.5673,experiments/redo/sigma.py
+-1 sigma,2016,Nov,9422,22.9001,experiments/redo/sigma.py
+-1 sigma,2016,Dec,5159,12.5389,experiments/redo/sigma.py
+-1 sigma,2017,Jan,5345,12.991,experiments/redo/sigma.py
+-1 sigma,2017,Feb,624,1.51662,experiments/redo/sigma.py
+-1 sigma,2017,Mar,5228,12.7066,experiments/redo/sigma.py
+-1 sigma,2017,Apr,6786,16.4933,experiments/redo/sigma.py
+-1 sigma,2017,May,7050,17.1349,experiments/redo/sigma.py
+-1 sigma,2017,Jun,5413,13.1562,experiments/redo/sigma.py
+-1 sigma,2017,Jul,5131,12.4708,experiments/redo/sigma.py
+-1 sigma,2017,Aug,6309,15.3339,experiments/redo/sigma.py
+-1 sigma,2017,Sep,6541,15.8978,experiments/redo/sigma.py
+-1 sigma,2017,Oct,7727,18.7804,experiments/redo/sigma.py
+-1 sigma,2017,Nov,6663,16.1943,experiments/redo/sigma.py
+-1 sigma,2017,Dec,4746,11.5351,experiments/redo/sigma.py
+-1 sigma,2018,Jan,4452,10.8205,experiments/redo/sigma.py
+-1 sigma,2018,Feb,1355,3.29331,experiments/redo/sigma.py
+-1 sigma,2018,Mar,5525,13.4284,experiments/redo/sigma.py
+-1 sigma,2018,Apr,7015,17.0499,experiments/redo/sigma.py
+-1 sigma,2018,May,5132,12.4733,experiments/redo/sigma.py
+-1 sigma,2018,Jun,6423,15.611,experiments/redo/sigma.py
+-1 sigma,2018,Jul,5682,13.81,experiments/redo/sigma.py
+-1 sigma,2018,Aug,5936,14.4274,experiments/redo/sigma.py
+-1 sigma,2018,Sep,5880,14.2913,experiments/redo/sigma.py
+-1 sigma,2018,Oct,5914,14.3739,experiments/redo/sigma.py
+-1 sigma,2018,Nov,6937,16.8603,experiments/redo/sigma.py
+-1 sigma,2018,Dec,5298,12.8767,experiments/redo/sigma.py
+-1 sigma,2019,Jan,2239,5.44186,experiments/redo/sigma.py
+-1 sigma,2019,Feb,379,0.921155,experiments/redo/sigma.py
+-1 sigma,2019,Mar,6051,14.7069,experiments/redo/sigma.py
+-1 sigma,2019,Apr,7660,18.6175,experiments/redo/sigma.py
+-1 sigma,2019,May,5263,12.7917,experiments/redo/sigma.py
+-1 sigma,2019,Jun,5748,13.9704,experiments/redo/sigma.py
+-1 sigma,2019,Jul,5680,13.8052,experiments/redo/sigma.py
+-1 sigma,2019,Aug,5438,13.217,experiments/redo/sigma.py
+-1 sigma,2019,Sep,6271,15.2416,experiments/redo/sigma.py
+-1 sigma,2019,Oct,7338,17.8349,experiments/redo/sigma.py
+-1 sigma,2019,Nov,4439,10.7889,experiments/redo/sigma.py
+-1 sigma,2019,Dec,3489,8.47997,experiments/redo/sigma.py

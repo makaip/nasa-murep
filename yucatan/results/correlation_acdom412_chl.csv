@@ -1,0 +1,17 @@
+class,scope,paper_figure,statistic,n_inside,r_inside,n_outside,r_outside,diff_in_minus_out,diff_ci95_low,diff_ci95_high,bootstrap_p,source_script
+IF,May 2018,Fig 17,Pearson (log10-log10),14578,0.878723,470779,0.964503,-0.0857801,,,,experiments/rerun_10m/paper_stats_10m.py
+IF,May 2018,Fig 17,Spearman,14578,0.890449,470779,0.96745,-0.0770009,,,,experiments/rerun_10m/paper_stats_10m.py
+IF,May-Sep 2010-2019,Fig 18,Pearson (log10-log10),921961,0.926225,19387278,0.969915,-0.0436896,-0.0671799,-0.0261851,0.0005,experiments/rerun_10m/paper_stats_10m.py
+IF,May-Sep 2010-2019,Fig 18,Spearman,921961,0.920138,19387278,0.972763,-0.0526249,-0.0682474,-0.0378545,0.0005,experiments/rerun_10m/paper_stats_10m.py
+IF,Oct-Apr 2010-2019,Fig 19,Pearson (log10-log10),472727,0.971597,35095021,0.967751,0.00384561,-0.00679635,0.0106639,0.387,experiments/rerun_10m/paper_stats_10m.py
+IF,Oct-Apr 2010-2019,Fig 19,Spearman,472727,0.976564,35095021,0.982697,-0.00613384,-0.0175646,0.00120264,0.151,experiments/rerun_10m/paper_stats_10m.py
+IF,All months 2010-2019,Fig 20,Pearson (log10-log10),1394688,0.953432,54482299,0.969533,-0.0161011,-0.0306384,-0.00646459,0.001,experiments/rerun_10m/paper_stats_10m.py
+IF,All months 2010-2019,Fig 20,Spearman,1394688,0.946895,54482299,0.980471,-0.033576,-0.0476229,-0.022653,0.0005,experiments/rerun_10m/paper_stats_10m.py
+-1 sigma,May 2018,,Pearson (log10-log10),70306,0.963984,415051,0.956474,0.00751036,,,,experiments/rerun_10m/paper_stats_10m.py
+-1 sigma,May 2018,,Spearman,70306,0.976542,415051,0.954223,0.0223196,,,,experiments/rerun_10m/paper_stats_10m.py
+-1 sigma,May-Sep 2010-2019,,Pearson (log10-log10),3787351,0.952373,16521888,0.961458,-0.00908456,-0.0160047,-0.00250502,0.005,experiments/rerun_10m/paper_stats_10m.py
+-1 sigma,May-Sep 2010-2019,,Spearman,3787351,0.968288,16521888,0.959008,0.00928008,0.00413386,0.0141403,0.0005,experiments/rerun_10m/paper_stats_10m.py
+-1 sigma,Oct-Apr 2010-2019,,Pearson (log10-log10),4663311,0.970125,30904437,0.963978,0.00614711,0.00108603,0.0100183,0.018,experiments/rerun_10m/paper_stats_10m.py
+-1 sigma,Oct-Apr 2010-2019,,Spearman,4663311,0.976129,30904437,0.980183,-0.00405409,-0.00900123,-0.000154606,0.039,experiments/rerun_10m/paper_stats_10m.py
+-1 sigma,All months 2010-2019,,Pearson (log10-log10),8450662,0.963219,47426325,0.965498,-0.00227889,-0.00729499,0.0019931,0.324,experiments/rerun_10m/paper_stats_10m.py
+-1 sigma,All months 2010-2019,,Spearman,8450662,0.973072,47426325,0.975325,-0.0022534,-0.00611033,0.00115267,0.214,experiments/rerun_10m/paper_stats_10m.py

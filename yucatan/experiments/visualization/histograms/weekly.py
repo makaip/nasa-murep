@@ -54,12 +54,12 @@ products = [
 ]
 
 product_info = {
-    'sst': {'title': 'Sea Surface Temperature', 'unit': '°C', 'log': False},
-    'chlorophyll': {'title': 'Chlorophyll-a', 'unit': r'$\log_{10}(\text{mg/m}^3)$', 'log': True},
+    'sst': {'title': 'Sea Surface Temperature', 'unit': 'Temperature (°C)', 'log': False},
+    'chlorophyll': {'title': 'Chlorophyll-a', 'unit': 'Log10 Chlorophyll-a', 'log': True},
     'cdom_412': {'title': 'CDOM 412', 'unit': r'$a_{\text{CDOM}}$ 412 $\text{ (m}^{-1}\text{)}$', 'log': False},
     'cdom_slope_275_295': {'title': 'CDOM Slope (275-295)', 'unit': r'$S_{275-295}$ $\text{ (nm}^{-1}\text{)}$', 'log': False},
     'cdom_slope_300_600': {'title': 'CDOM Slope (300-600)', 'unit': r'$S_{300-600}$ $\text{ (nm}^{-1}\text{)}$', 'log': False},
-    'ssl': {'title': 'Sea Surface Level', 'unit': r'$\text{m}$', 'log': False}
+    'ssl': {'title': 'Sea Surface Level', 'unit': 'Sea Level (m)', 'log': False}
 }
 
 available_products = [p for p in products if p in df_all_years.columns]
@@ -188,7 +188,7 @@ def plot_weekly_histograms(available_products, weekly_data, product_info):
 
     file_name = "_".join(available_products)
     FIGS_DIR.mkdir(parents=True, exist_ok=True)
-    plt.savefig(FIGS_DIR / file_name)
+    plt.savefig(FIGS_DIR / file_name, dpi=float(os.environ.get('YUC_DPI', plt.rcParams['figure.dpi'])))
 
 plot_weekly_histograms(available_products, weekly_data, product_info)
 

@@ -1,0 +1,4 @@
+region,region_px,max_deg,p95_deg,median_deg,pct_of_pixels_below_1deg,source_script
+IF class in any month of the climatology,3237,2.48748,0.225513,0.058086,99.2895,experiments/rerun_10m/paper_stats_10m.py
+IF class in any of the 120 maps,10551,27.9583,1.46623,0.070476,91.4321,experiments/rerun_10m/paper_stats_10m.py
+All pixels >= 10 m,41144,27.9583,6.11469,0.127766,77.4208,experiments/rerun_10m/paper_stats_10m.py

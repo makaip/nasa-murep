@@ -1,0 +1,9 @@
+preprocessing,k,log10_chl_pct,sst_pct,ssl_pct,source_script
+"unscaled, no depth mask",2,0.9,99,0.1,experiments/rerun_10m/paper_stats_10m.py
+"unscaled, no depth mask",3,0.8,99.1,0.1,experiments/rerun_10m/paper_stats_10m.py
+unscaled,2,0.9,99,0.1,experiments/rerun_10m/paper_stats_10m.py
+unscaled,3,0.9,99,0.1,experiments/rerun_10m/paper_stats_10m.py
+standardized,2,37,38.9,24.1,experiments/rerun_10m/paper_stats_10m.py
+standardized,3,26.3,23.4,50.3,experiments/rerun_10m/paper_stats_10m.py
+Yeo-Johnson,2,37.4,36.6,26,experiments/rerun_10m/paper_stats_10m.py
+Yeo-Johnson,3,31.3,33.1,35.6,experiments/rerun_10m/paper_stats_10m.py
