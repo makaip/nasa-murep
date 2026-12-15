@@ -1,4 +1,4 @@
-"""Figures for the redo analysis -> outputs/redo/figs (PNG + PDF, 600 dpi).
+"""Figures for the redo analysis -> outputs/redo/figs (PNG only, 600 dpi).
 
   * violins_<method>.png : inside vs outside by calendar month (2010-2019 pooled) for
     a_CDOM(412), S275-295, S300-600, log10 Chl-a, styled like the original per-year
@@ -38,8 +38,7 @@ VAR_LABEL = {"a412": r"$a_{\mathrm{CDOM}}(412)$ (m$^{-1}$)", "s275": r"$S_{275-2
 
 
 def save(fig, name):
-    for ext in ("png", "pdf"):
-        fig.savefig(c.FIG_DIR / f"{name}.{ext}", dpi=600, bbox_inches="tight")
+    fig.savefig(c.FIG_DIR / f"{name}.png", dpi=600, bbox_inches="tight")
     plt.close(fig)
 
 
