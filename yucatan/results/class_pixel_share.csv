@@ -1,0 +1,10 @@
+class,quantity,value_pct,denominator,source_script
+IF,Mean of all 120 monthly maps,2.31561,pixels >= 10 m,experiments/redo/iforest.py
+IF,Mean of the 50 May-Sep monthly maps,3.84396,pixels >= 10 m,experiments/redo/iforest.py
+IF,Highest calendar-month mean over 10 years (Aug),4.5523,pixels >= 10 m,experiments/redo/iforest.py
+IF,Highest single monthly map (Oct 2017),9.70494,pixels >= 10 m,experiments/redo/iforest.py
+IF,"Daily pixels inside the class, all months",2.496,daily pixels >= 10 m with aCDOM412 >= 10^-3.5 and Chl-a > 0,experiments/rerun_10m/paper_stats_10m.py
+IF,"Daily pixels inside the class, May-Sep",4.53953,daily pixels >= 10 m with aCDOM412 > 0,experiments/rerun_10m/paper_stats_10m.py
+-1 sigma,Weekly rule (week-of-year climatology 2010-2019),12.2104,pixel-weeks >= 10 m,experiments/rerun_10m/paper_stats_10m.py
+-1 sigma,"Weekly rule, old version with no depth mask",13.2088,"pixel-weeks, whole grid",experiments/rerun_10m/paper_stats_10m.py
+-1 sigma,Monthly rule (per month-year),12.8734,classified pixel-months >= 10 m,experiments/rerun_10m/paper_stats_10m.py

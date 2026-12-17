@@ -145,12 +145,12 @@ def main():
     L += ["", "## IF feature importances", "",
           f"- Surrogate RF per month-year: SST anomaly {100*si['sst_anom_mean']:.1f}% +/- {100*si['sst_anom_sd']:.1f}%, "
           f"SSL anomaly {100*si['ssl_anom_mean']:.1f}% +/- {100*si['ssl_anom_sd']:.1f}% (redo/iforest.py; results.md section 2c)."]
-    L += ["", "## Figures (yucatan/outputs/redo/figs, PNG + PDF, 600 dpi; produced by redo/figures.py)", "",
+    L += ["", "## Figures (yucatan/outputs/redo/figs, PNG only, 600 dpi; produced by redo/figures.py)", "",
           "Paper figure numbers are not filled in because the draft (.docx) was not opened; the column gives the suggested placement.", "",
           "| File | Description | Suggested paper use / replaces |", "|---|---|---|"]
     for f, d, use in FIGS:
-        L.append(f"| figs/{f}.png / .pdf | {d} | {use} |")
-    L += ["", "PNGs are git-ignored by the repo's global `*.png` rule; the PDFs are committed and the PNGs exist on disk.", "",
+        L.append(f"| figs/{f}.png | {d} | {use} |")
+    L += ["", "PNGs are git-ignored by the repo's global `*.png` rule, so the figures exist on disk only.", "",
           "## Known issues", "",
           "1. RESOLVED 2026-11-08: `yucatan/figs/bayth_preclassified.pkl` was a pipeline4 build while code said pipeline5; regenerated with "
           "pipeline5 (pipeline4 copy kept in figs/_backup_pipeline4_2026-11-08/). All figure scripts now read this one pickle (audit: results.md section 10).",

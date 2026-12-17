@@ -1,0 +1,13 @@
+month,n_years_with_class,years_with_class,mean_area_pct_all_10_years,mean_area_pct_years_with_class,climatology_class_px,climatology_class_pct,source_script
+Jan,2,2016 2018,0.0454501,0.227251,0,0,experiments/rerun_10m/paper_stats_10m.py
+Feb,2,2012 2013,0.100622,0.503111,0,0,experiments/rerun_10m/paper_stats_10m.py
+Mar,8,2011 2012 2014 2015 2016 2017 2018 2019,0.713348,0.891685,0,0,experiments/rerun_10m/paper_stats_10m.py
+Apr,9,2011 2012 2013 2014 2015 2016 2017 2018 2019,2.38164,2.64626,420,1.0208,experiments/rerun_10m/paper_stats_10m.py
+May,10,2010 2011 2012 2013 2014 2015 2016 2017 2018 2019,4.00083,4.00083,1758,4.2728,experiments/rerun_10m/paper_stats_10m.py
+Jun,10,2010 2011 2012 2013 2014 2015 2016 2017 2018 2019,3.57914,3.57914,1370,3.32977,experiments/rerun_10m/paper_stats_10m.py
+Jul,10,2010 2011 2012 2013 2014 2015 2016 2017 2018 2019,4.21155,4.21155,1744,4.23877,experiments/rerun_10m/paper_stats_10m.py
+Aug,10,2010 2011 2012 2013 2014 2015 2016 2017 2018 2019,4.5523,4.5523,1668,4.05405,experiments/rerun_10m/paper_stats_10m.py
+Sep,10,2010 2011 2012 2013 2014 2015 2016 2017 2018 2019,2.876,2.876,809,1.96626,experiments/rerun_10m/paper_stats_10m.py
+Oct,9,2010 2011 2013 2014 2015 2016 2017 2018 2019,3.50452,3.89391,507,1.23226,experiments/rerun_10m/paper_stats_10m.py
+Nov,9,2011 2012 2013 2014 2015 2016 2017 2018 2019,1.59659,1.77399,97,0.235757,experiments/rerun_10m/paper_stats_10m.py
+Dec,6,2010 2012 2016 2017 2018 2019,0.225306,0.37551,0,0,experiments/rerun_10m/paper_stats_10m.py

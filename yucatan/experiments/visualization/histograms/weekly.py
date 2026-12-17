@@ -1,3 +1,4 @@
+import os
 import pickle
 import sys
 from pathlib import Path
@@ -15,7 +16,9 @@ from matplotlib.ticker import FixedLocator, MaxNLocator
 
 plt.style.use('default')
 target_year = 2018
-FIGS_DIR = Path(__file__).resolve().parents[3] / 'figs' / 'histograms'
+# YUC_FIGS_ROOT redirects output (default yucatan/figs); YUC_DEPTH10=1 drops < 10 m pixels (depth10-everywhere)
+FIGS_DIR = Path(os.environ.get('YUC_FIGS_ROOT', Path(__file__).resolve().parents[3] / 'figs')) / 'histograms'
+DEPTH10 = os.environ.get('YUC_DEPTH10') == '1'
 
 try:
     with open(r'E:\satdata\Custom\yucatan_sst_chlor_cdomslope_ssl_bathy_2010-2019_v4.pkl', 'rb') as f:
@@ -35,6 +38,12 @@ except FileNotFoundError:
 
 df_all_years = df.copy()
 
+DEEP = None
+if DEPTH10:
+    sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+    from depth_cutoff import deep_mask
+    DEEP = deep_mask(metadata['bathymetry'])
+
 products = [
     'sst', 
     'chlorophyll', 
@@ -45,12 +54,12 @@ products = [
 ]
 
 product_info = {
-    'sst': {'title': 'Sea Surface Temperature', 'unit': '°C', 'log': False},
-    'chlorophyll': {'title': 'Chlorophyll-a', 'unit': r'$\log_{10}(\text{mg/m}^3)$', 'log': True},
+    'sst': {'title': 'Sea Surface Temperature', 'unit': 'Temperature (°C)', 'log': False},
+    'chlorophyll': {'title': 'Chlorophyll-a', 'unit': 'Log10 Chlorophyll-a', 'log': True},
     'cdom_412': {'title': 'CDOM 412', 'unit': r'$a_{\text{CDOM}}$ 412 $\text{ (m}^{-1}\text{)}$', 'log': False},
     'cdom_slope_275_295': {'title': 'CDOM Slope (275-295)', 'unit': r'$S_{275-295}$ $\text{ (nm}^{-1}\text{)}$', 'log': False},
     'cdom_slope_300_600': {'title': 'CDOM Slope (300-600)', 'unit': r'$S_{300-600}$ $\text{ (nm}^{-1}\text{)}$', 'log': False},
-    'ssl': {'title': 'Sea Surface Level', 'unit': r'$\text{m}$', 'log': False}
+    'ssl': {'title': 'Sea Surface Level', 'unit': 'Sea Level (m)', 'log': False}
 }
 
 available_products = [p for p in products if p in df_all_years.columns]
@@ -66,6 +75,8 @@ for week_num, week_df in tqdm(df_all_years.groupby('week'), desc="Processing wee
             grid = row.get(p)
             if grid is not None and not (isinstance(grid, float) and np.isnan(grid)):
                 grid_arr = np.array(grid, dtype=float)
+                if DEEP is not None:
+                    grid_arr = np.where(DEEP, grid_arr, np.nan)
                 if not np.isnan(grid_arr).all():
                     grids.append(grid_arr)
         
@@ -177,7 +188,7 @@ def plot_weekly_histograms(available_products, weekly_data, product_info):
 
     file_name = "_".join(available_products)
     FIGS_DIR.mkdir(parents=True, exist_ok=True)
-    plt.savefig(FIGS_DIR / file_name)
+    plt.savefig(FIGS_DIR / file_name, dpi=float(os.environ.get('YUC_DPI', plt.rcParams['figure.dpi'])))
 
 plot_weekly_histograms(available_products, weekly_data, product_info)
 

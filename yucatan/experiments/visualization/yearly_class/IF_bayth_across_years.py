@@ -1,7 +1,10 @@
 """Plot Bayth climatology classifications from the shared pickle."""
 
+import os
 from pathlib import Path
 import sys
+
+import numpy as np
 
 import matplotlib.colors as mcolors
 import matplotlib.pyplot as plt
@@ -9,9 +12,12 @@ import cartopy.crs as ccrs
 import cartopy.feature as cfeature
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from bayth_classification import PICKLE_PATH, load_preclassified
+from bayth_classification import PICKLE_PATH, deep_mask, load_preclassified
 
-OUT_DIR = Path(__file__).resolve().parents[3] / "figs" / "bayth"
+# YUC_FIGS_ROOT redirects output (default yucatan/figs). YUC_DEPTH10=1 (depth10-everywhere): < 10 m pixels are in
+# neither group, so they are left blank instead of drawn as non-upwelling, and *_IF_anom.png score maps are drawn too.
+OUT_DIR = Path(os.environ.get("YUC_FIGS_ROOT", Path(__file__).resolve().parents[3] / "figs")) / "bayth"
+DEPTH10 = os.environ.get("YUC_DEPTH10") == "1"
 MONTH_NAMES = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
 
 
@@ -19,6 +25,7 @@ def plot_climatology(data):
     fig, axes = plt.subplots(3, 4, figsize=(28, 10), subplot_kw={"projection": ccrs.PlateCarree()}, dpi=400)
     cmap = mcolors.ListedColormap(["#1f5fa8", "#c0392b"])
     norm = mcolors.BoundaryNorm([-1.5, 0, 1.5], cmap.N)
+    deep = deep_mask(data["bathymetry"])
     mesh = None
     any_no_upwelling = False
     for month, ax in enumerate(axes.ravel(), 1):
@@ -29,7 +36,8 @@ def plot_climatology(data):
         if record is None:
             ax.set_title(f"{MONTH_NAMES[month - 1]}\nNo Data")
             continue
-        mesh = ax.pcolormesh(data["lon_grid"], data["lat_grid"], record["classes"], cmap=cmap, norm=norm, transform=ccrs.PlateCarree(), shading="auto")
+        classes = np.where(deep, record["classes"], np.nan) if DEPTH10 else record["classes"]
+        mesh = ax.pcolormesh(data["lon_grid"], data["lat_grid"], classes, cmap=cmap, norm=norm, transform=ccrs.PlateCarree(), shading="auto")
         if (record["classes"] == 1).any():
             ax.set_title(MONTH_NAMES[month - 1])
         else:

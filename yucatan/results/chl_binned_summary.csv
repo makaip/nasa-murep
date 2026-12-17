@@ -1,0 +1,13 @@
+bin_width_log10,months,variable,unit,n_bins,n_inside,weighted_diff_in_minus_out,diff_ci95_low,diff_ci95_high,weighted_diff_pct,diff_pct_ci95_low,diff_pct_ci95_high,n_bins_ci_above_0,n_bins_ci_below_0,n_bins_ci_includes_0,source_script
+0.2,May-Sep,aCDOM412,m^-1,12,919747,0.00589387,0.00395313,0.00797901,5.28965,3.62629,7.1051,9,0,3,experiments/redo/sec35_stats.py
+0.2,May-Sep,S275-295,nm^-1,12,919747,-0.000452006,-0.000578636,-0.000331406,-1.51457,-1.9435,-1.09717,0,9,3,experiments/redo/sec35_stats.py
+0.2,May-Sep,S300-600,nm^-1,12,919747,-0.000208711,-0.000260398,-0.000157123,-0.964613,-1.20499,-0.723965,0,9,3,experiments/redo/sec35_stats.py
+0.2,All months,aCDOM412,m^-1,14,1394151,0.00532545,0.00350376,0.00716904,5.0373,3.38006,6.74957,8,0,6,experiments/redo/sec35_stats.py
+0.2,All months,S275-295,nm^-1,14,1394151,-0.000480109,-0.000608309,-0.00035403,-1.59133,-2.02136,-1.17057,0,8,6,experiments/redo/sec35_stats.py
+0.2,All months,S300-600,nm^-1,14,1394151,-0.000245186,-0.000302165,-0.000190868,-1.12526,-1.38946,-0.873163,0,7,7,experiments/redo/sec35_stats.py
+0.05,May-Sep,aCDOM412,m^-1,37,913654,0.00497034,0.00286414,0.00718425,3.64047,1.83831,5.56356,22,0,15,experiments/redo/sec35_stats.py
+0.05,May-Sep,S275-295,nm^-1,37,913654,-0.000307085,-0.000442864,-0.000174297,-1.09545,-1.55832,-0.639688,1,25,11,experiments/redo/sec35_stats.py
+0.05,May-Sep,S300-600,nm^-1,37,913654,-0.000152557,-0.000208043,-9.65588e-05,-0.725215,-0.983948,-0.462031,2,25,10,experiments/redo/sec35_stats.py
+0.05,All months,aCDOM412,m^-1,41,1386508,0.00428327,0.00240469,0.00613857,3.45929,1.85519,5.16826,22,2,17,experiments/redo/sec35_stats.py
+0.05,All months,S275-295,nm^-1,41,1386508,-0.000342372,-0.000467077,-0.000221486,-1.18583,-1.61087,-0.770618,3,24,14,experiments/redo/sec35_stats.py
+0.05,All months,S300-600,nm^-1,41,1386508,-0.00019064,-0.000247566,-0.000137256,-0.891025,-1.15381,-0.639116,3,26,12,experiments/redo/sec35_stats.py
